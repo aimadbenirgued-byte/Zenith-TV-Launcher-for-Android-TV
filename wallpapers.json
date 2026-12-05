@@ -1,10 +1,19 @@
-[
-  {
-    "title": "منظر جوي 1 - طبيعة",
-    "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
-  },
-  {
-    "title": "منظر جوي 2 - طبيعة",
-    "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
-  }
-]
+{
+  "wallpapers": [
+    "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-02f6361d-390c-4015-a06d-e92bf6d727aa.mp4",
+    "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-bfd4ffc6-0901-44dc-b939-da5f3e958eaa.mp4",
+    "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-5853ae03-cf6e-4087-ad46-670ef0b225f2.mp4",
+    "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-b6efb9f4-7489-4d53-a243-03f8e1c22d6f.mp4",
+    "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-cee0c4ce-e264-4b34-9340-40fa6292ac59.mp4",
+    "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-797f3ba6-8913-4215-bdec-29c3ef3be88c.mp4",
+    "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-d4f623e8-d559-4993-b943-cc849024939b.mp4",
+    "https://github.com/glouel/AerialCommunity/releases/download/mw2-1080p-sdr/video_inspire_italy_como_cerano-dintelvi_006.1080-sdr.mov",
+    "https://github.com/glouel/AerialCommunity/releases/download/mw2-1080p-sdr/video_inspire_oregon_lone-ranch-beach_00001.1080-sdr.mov",
+    "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-ee377c5d-2076-4279-843e-f5163e4703a3.mp4",
+    "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-375f9f99-1a78-44f7-8563-cf370a252896.mp4",
+    "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-5cd28834-7c08-40fa-8660-6ce892e45a8d.mp4",
+    "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-fe8f3976-fcfa-405e-8d5c-286f57df7e74.mp4",
+    "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-3fb8f0dc-83e9-43d8-a500-d95364e60fa4.mp4",
+    "https://aebcs-cdn-prod-na.services.firetv.amazon.dev/content/FHD/content-a5ba1bdf-afc1-4066-9803-098c31237296.mp4"
+  ]
+}
